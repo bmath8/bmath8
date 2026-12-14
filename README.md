@@ -9,11 +9,11 @@ listening, handling rejection, and working out what someone actually needed.
 
 That work made me curious about sales and marketing, and then about the tools themselves. AI gave me
 a way to start turning ideas into things I could try, and I kept going until they worked properly.
-Since 2024 I have built and run my own software with Claude, Codex and local models. Today that is two
-live apps anyone can open and a system of AI agents on my own PC, backed by 460+ passing tests.
+Since 2024 I have built software with Claude, Codex and local models. Today that is two
+live apps anyone can open and a Windows automation system I built in 2026, backed by 400+ passing tests.
 
 I build around everyday problems and interests: tracking warranties, a family fantasy draft,
-organizing a job search, listening to music with friends. I want what I build to make someone's day a
+home automation, listening to music with friends. I want what I build to make someone's day a
 little easier. I'm looking for a team where I can bring the customer-facing experience and the
 curiosity, do useful work, and keep growing technically.
 
@@ -25,7 +25,7 @@ curiosity, do useful work, and keep growing technically.
 
 | Project | What it is | Status |
 |---|---|---|
-| **[brian-os](https://github.com/bmath8/brian-os)** | Scheduled AI agents on my own PC, built to run on a local model through Ollama: 30+ scheduled Python jobs with health checks, self-recovery and phone alerts. Anything that sends, spends, deploys or deletes waits for my approval. | Built · being upgraded · **235 tests passing** |
+| **[brian-os](https://github.com/bmath8/brian-os)** | Windows automation system built to run on a local model through Ollama: 30+ scheduled Python and PowerShell jobs with health checks, a reviewer model and phone alerts. Anything that sent, spent, deployed or deleted waited for my approval. | Built in 2026 · **235 tests passing** (private repo) |
 | **Family Draft Desk** | A real-time draft room for a sixteen-team league across phones, tablets and laptops. Shared clock, reconnect-safe picks, and commissioner pause, undo and repair while the draft is live. | **[Open the public test room ↗](https://family-draft-desk.vercel.app/?demo=1)** · no account · **142 tests passing** |
 | **Warranty Tracker** | Add a purchase and see how long the warranty has left, with anything close to expiring flagged first. No account, no server, and no data leaves the device. | **[Live, try it ↗](https://warranty-tracker-azure.vercel.app)** |
 | **[boombox](https://github.com/bmath8/boombox)** | Listen-together music prototype. Room history lives in Postgres; live traffic runs over WebSockets and Redis. | Prototype · Jest/RTL |
@@ -36,7 +36,7 @@ curiosity, do useful work, and keep growing technically.
 The process guardian in brian-os failed *silently*: it aborted on every run for days while its exit
 codes still read success, and 160 orphaned processes built up until the disk was down to 0.4 GB
 free. I traced it to a helper that used a name PowerShell reserves, renamed it, and gave the
-guardian a heartbeat that the watchdog checks. Three tests went into the suite; one runs the real
+guardian a heartbeat that the watchdog checked. Three tests went into the suite; one runs the real
 guardian and fails on any error output
 ([the tests](https://github.com/bmath8/brian-os/blob/main/tests/test_powershell.py)).
 Every bug I fix gets a test so it can't come back.
@@ -45,8 +45,8 @@ Every bug I fix gets a test so it can't come back.
 
 **AI:** `Claude Code` · `Codex` · local models (`Ollama`) · AI agents · LLM app development (OpenAI, Anthropic)<br>
 **Support:** troubleshooting · root-cause analysis · help desk · customer service · documentation<br>
-**Systems:** `Windows` · `PowerShell` · monitoring · log analysis<br>
-**Testing:** `pytest` · `node:test` · `Jest/RTL` · `Playwright` · regression testing<br>
+**Systems:** `Windows` · `PowerShell` · monitoring · scheduled automation<br>
+**Testing:** `pytest` · `node:test` · `Jest/RTL` · regression testing<br>
 **Build:** `Python` · `JavaScript` · `TypeScript` · `SQL` · `React` / `Next.js` · `Node.js` · `Postgres/Supabase` · `Docker`
 
 <sub>Every number here is checkable: the test counts come from real <code>pytest</code> and <code>node:test</code> runs.</sub>
